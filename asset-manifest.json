@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/blog-settings-manager/static/css/main.9e17977a.css",
+    "main.js": "/blog-settings-manager/static/js/main.dc1337c5.js",
+    "index.html": "/blog-settings-manager/index.html",
+    "main.9e17977a.css.map": "/blog-settings-manager/static/css/main.9e17977a.css.map",
+    "main.dc1337c5.js.map": "/blog-settings-manager/static/js/main.dc1337c5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e17977a.css",
+    "static/js/main.dc1337c5.js"
+  ]
+}
